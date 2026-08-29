@@ -37,6 +37,7 @@ const io = initializeSocket(server);
 const allowedOrigins = [
   'http://localhost:3000',
   'http://localhost:3001',
+  'https://food-bridge-olive.vercel.app',
   process.env.FRONTEND_URL
 ].filter(Boolean);
 
