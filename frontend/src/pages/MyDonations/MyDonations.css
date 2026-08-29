@@ -1,0 +1,274 @@
+.my-donations-page {
+  padding: 40px 0 80px;
+  min-height: 80vh;
+}
+
+.my-donations-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.my-donations-header h1 {
+  font-size: 2.2rem;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.my-donations-header p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+/* Tabs */
+.my-activity-tabs {
+  display: flex;
+  gap: 12px;
+  border-bottom: 2px solid var(--border-color);
+  margin-bottom: 32px;
+}
+
+.activity-tab-btn {
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  background: transparent;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all var(--transition-fast);
+}
+
+.activity-tab-btn:hover {
+  color: var(--primary-start);
+}
+
+.activity-tab-btn.active {
+  color: var(--primary-start);
+  border-bottom-color: var(--primary-start);
+}
+
+.activity-tab-count {
+  background: rgba(255, 107, 53, 0.12);
+  color: #FF6B35;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+/* Activity Items List */
+.activity-items-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.activity-card {
+  background: white;
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transition: all var(--transition-fast);
+}
+
+.activity-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: rgba(255, 107, 53, 0.3);
+}
+
+.activity-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.activity-card-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.activity-food-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 107, 53, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+}
+
+.activity-title-block h3 {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.activity-time-text {
+  font-size: 0.82rem;
+  color: var(--text-light);
+}
+
+.activity-status-tag {
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: capitalize;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.activity-status-tag.available { background: rgba(6, 214, 160, 0.12); color: #00A676; }
+.activity-status-tag.claimed { background: rgba(247, 147, 30, 0.12); color: #F7931E; }
+.activity-status-tag.picked_up { background: rgba(0, 180, 216, 0.12); color: #0077B6; }
+.activity-status-tag.delivered { background: rgba(123, 47, 247, 0.12); color: #7B2FF7; }
+.activity-status-tag.expired { background: rgba(255, 77, 109, 0.12); color: #FF4D6D; }
+
+/* Details Sub-grid */
+.activity-details-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  background: var(--bg-primary);
+  padding: 16px;
+  border-radius: var(--radius-lg);
+}
+
+.activity-detail-col {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.activity-detail-col span {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--text-light);
+  text-transform: uppercase;
+}
+
+.activity-detail-col strong {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+}
+
+/* Claimer / Donor Box */
+.activity-party-box {
+  background: linear-gradient(135deg, rgba(0, 180, 216, 0.06) 0%, rgba(123, 47, 247, 0.04) 100%);
+  border: 1px solid rgba(0, 180, 216, 0.2);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.party-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.party-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--secondary-gradient);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+/* Card Actions */
+.activity-actions-bar {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-status-pickup {
+  background: var(--secondary-gradient);
+  color: white;
+  padding: 8px 18px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 0.88rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all var(--transition-fast);
+}
+
+.btn-status-deliver {
+  background: var(--accent-green-gradient);
+  color: white;
+  padding: 8px 18px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 0.88rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all var(--transition-fast);
+}
+
+@media (max-width: 800px) {
+  .activity-details-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .activity-details-grid {
+    grid-template-columns: 1fr;
+  }
+  .activity-actions-bar {
+    justify-content: stretch;
+  }
+  .activity-actions-bar button {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+.btn-feedback-action {
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+  transition: all 0.2s;
+}
+
+.btn-feedback-action:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(245, 158, 11, 0.4);
+}

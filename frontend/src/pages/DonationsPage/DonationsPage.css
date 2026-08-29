@@ -1,0 +1,227 @@
+.donations-page {
+  padding: 40px 0 80px;
+  min-height: 80vh;
+}
+
+.donations-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.donations-header-text h1 {
+  font-size: 2.2rem;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.donations-header-text p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+.donations-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.view-toggle-group {
+  display: flex;
+  background: white;
+  padding: 4px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.view-toggle-btn {
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all var(--transition-fast);
+}
+
+.view-toggle-btn.active {
+  background: var(--primary-gradient);
+  color: white;
+  box-shadow: 0 2px 10px rgba(255, 107, 53, 0.3);
+}
+
+/* Filter Toolbar */
+.donations-filter-toolbar {
+  background: white;
+  border-radius: var(--radius-xl);
+  padding: 22px 26px;
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-md);
+  margin-bottom: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.filter-top-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.search-input-box {
+  flex: 2;
+  min-width: 260px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-input-icon {
+  position: absolute;
+  left: 16px;
+  color: var(--text-light);
+  font-size: 1.1rem;
+}
+
+.search-input-box input {
+  width: 100%;
+  padding: 12px 16px 12px 46px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--border-color);
+  background: var(--bg-primary);
+  font-size: 0.92rem;
+  transition: all var(--transition-fast);
+}
+
+.search-input-box input:focus {
+  border-color: #FF6B35;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.12);
+}
+
+.filter-select-group {
+  display: flex;
+  gap: 12px;
+  flex: 1;
+  min-width: 280px;
+}
+
+.filter-select {
+  flex: 1;
+  padding: 11px 16px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--border-color);
+  background: var(--bg-primary);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.filter-select:focus {
+  border-color: #FF6B35;
+}
+
+/* Category Filter Chips */
+.filter-categories-strip {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.category-chip-btn {
+  padding: 8px 18px;
+  border-radius: var(--radius-full);
+  background: var(--bg-primary);
+  border: 1.5px solid var(--border-color);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  transition: all var(--transition-fast);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.category-chip-btn:hover {
+  border-color: #FF6B35;
+  color: var(--primary-start);
+}
+
+.category-chip-btn.active {
+  background: rgba(255, 107, 53, 0.12);
+  border-color: #FF6B35;
+  color: var(--primary-start);
+  font-weight: 700;
+}
+
+/* Content Area */
+.donations-results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.donations-grid-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 28px;
+}
+
+.empty-donations-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: white;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.empty-state-emoji {
+  font-size: 3.5rem;
+}
+
+.empty-donations-state h3 {
+  font-size: 1.3rem;
+  color: var(--text-primary);
+}
+
+.empty-donations-state p {
+  color: var(--text-secondary);
+  max-width: 420px;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .filter-top-row {
+    flex-direction: column;
+  }
+  .filter-select-group {
+    width: 100%;
+  }
+  .donations-page-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .donations-header-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

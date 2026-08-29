@@ -1,0 +1,199 @@
+.register-page {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: radial-gradient(circle at 90% 10%, rgba(255, 107, 53, 0.08) 0%, transparent 40%),
+              radial-gradient(circle at 10% 90%, rgba(6, 214, 160, 0.08) 0%, transparent 40%);
+  box-sizing: border-box;
+}
+
+.register-card {
+  background: white;
+  width: 100%;
+  max-width: 640px;
+  border-radius: var(--radius-xl);
+  padding: 36px 32px;
+  box-shadow: var(--shadow-xl);
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.register-header {
+  text-align: center;
+}
+
+.register-header h1 {
+  font-size: 1.8rem;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.register-header p {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+
+/* Role Selector Grid */
+.role-selection-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.role-select-box {
+  background: var(--bg-primary);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 12px 8px;
+  text-align: center;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  transition: all var(--transition-fast);
+}
+
+.role-select-box .role-emoji {
+  font-size: 1.6rem;
+}
+
+.role-select-box .role-name {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.role-select-box:hover {
+  border-color: #FF6B35;
+  transform: translateY(-2px);
+}
+
+.role-select-box.selected {
+  background: rgba(255, 107, 53, 0.08);
+  border-color: #FF6B35;
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.2);
+}
+
+.role-select-box.selected .role-name {
+  color: #FF6B35;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.register-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.register-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.register-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.register-field label {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.register-field input {
+  width: 100%;
+  box-sizing: border-box;
+  min-width: 0;
+  padding: 11px 14px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--border-color);
+  background: var(--bg-primary);
+  font-size: 0.92rem;
+  transition: all var(--transition-fast);
+}
+
+.register-field input:focus {
+  border-color: #FF6B35;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.12);
+  outline: none;
+}
+
+.btn-register-submit {
+  padding: 13px;
+  border-radius: var(--radius-full);
+  background: var(--primary-gradient);
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: var(--shadow-glow-orange);
+  transition: all var(--transition-fast);
+  margin-top: 10px;
+  width: 100%;
+}
+
+.btn-register-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(255, 107, 53, 0.45);
+}
+
+.btn-register-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.register-footer-text {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.register-footer-text a {
+  color: var(--primary-start);
+  font-weight: 700;
+  margin-left: 4px;
+}
+
+.register-footer-text a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .role-selection-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .register-grid-2, .register-grid-3 {
+    grid-template-columns: 1fr;
+  }
+  .register-card {
+    padding: 28px 20px;
+  }
+}
