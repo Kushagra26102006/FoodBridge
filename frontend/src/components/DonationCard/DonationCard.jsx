@@ -15,7 +15,9 @@ export const getFoodImage = (donation) => {
   if (donation?.images && donation.images.length > 0) {
     const img = donation.images[0];
     if (img.startsWith('http') || img.startsWith('/images/')) return img;
-    const backendBase = process.env.REACT_APP_API_URL ? process.env.REACT_APP_API_URL.replace('/api', '') : 'http://localhost:5005';
+    const backendBase = process.env.REACT_APP_API_URL
+  ? process.env.REACT_APP_API_URL.replace(/\/api\/?$/, '')
+  : 'https://foodbridge-1-mmv4.onrender.com';
     return `${backendBase}${img}`;
   }
 

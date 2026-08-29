@@ -1,4 +1,4 @@
-const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:5005/api';
+const API_URL = process.env.REACT_APP_API_URL || 'https://foodbridge-1-mmv4.onrender.com/api';
 
 class ApiService {
   constructor() {

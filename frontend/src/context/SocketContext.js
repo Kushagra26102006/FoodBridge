@@ -12,7 +12,9 @@ export const SocketProvider = ({ children }) => {
   const { user } = useAuth();
 
   useEffect(() => {
-    const SOCKET_URL = process.env.REACT_APP_SOCKET_URL || 'http://localhost:5000';
+    const SOCKET_URL =
+  process.env.REACT_APP_SOCKET_URL ||
+  'https://foodbridge-1-mmv4.onrender.com';
     
     const newSocket = io(SOCKET_URL, {
       transports: ['websocket', 'polling'],
